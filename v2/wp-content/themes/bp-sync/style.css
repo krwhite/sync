@@ -1913,6 +1913,31 @@ body.login #login .submit .button {
 body.login #login #nav, #login #backtoblog {display:none;}
 /* end Login Page */
 
+/* Refresh Link */
+.refresh-link-container {
+	margin:10px 0 15px 0;
+	text-align:right;
+}
+.refresh-link {
+	display:inline-block;
+	padding:8px 15px;
+	background:#E1780F;
+	color:#FFF !important;
+	border-radius:3px;
+	font-size:14px;
+	font-weight:600;
+	text-decoration:none;
+	transition:background 0.3s ease;
+}
+.refresh-link:hover {
+	background:#BA690D;
+	color:#FFF !important;
+}
+.refresh-link i {
+	margin-right:5px;
+}
+/* end Refresh Link */
+
 @media only screen and (max-width: 768px) {
 	html body {margin-top:0 !important;}
 	#navigation ul#nav {min-width:400px; padding-bottom:0;}
