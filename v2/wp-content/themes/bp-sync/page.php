@@ -23,6 +23,13 @@
     <h2 class="pagetitle">
       <?php the_title(); ?>
     </h2>
+    <?php if ( is_front_page() ) : ?>
+    <div class="refresh-link-container">
+      <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="refresh-link" title="Refresh this page">
+        <i class="icon-refresh"></i> Refresh Page
+      </a>
+    </div>
+    <?php endif; ?>
     <div id="post-<?php the_ID(); ?>" <?php post_class(); ?>>
       <div class="entry">
         <?php the_content( __( '<p class="serif">Read the rest of this page &rarr;</p>', 'buddypress' ) ); ?>
